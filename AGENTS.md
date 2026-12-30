@@ -105,6 +105,7 @@ For every public change: keep `VERSION` / `public/VERSION`, `CHANGELOG.md`, `pub
 - `public/404.html` is served at the missing URL (Apache `ErrorDocument`, and the Herd driver), so its links and assets must be root-relative (`/assets/...`), unlike the other pages ([#17](https://github.com/APESCIC/MyAPES.Website/issues/17)).
 - `/VERSION` has no file extension, so `Invoke-WebRequest` returns its body as bytes; decode it before comparing ([#16](https://github.com/APESCIC/MyAPES.Website/issues/16)).
 - Quick check after domain changes: `rg -n "https://beta\.apes\.me\.uk" public` should return nothing.
+- Public contact goes to Open a ticket at `https://myaccount.myapes.me.uk/open-a-ticket`. `/contact/` embeds the MyAPES Account form. Allowed embed origins are set on MyAPES Account under Admin, Forms, Embedding. Historical Change Log Hub text may still mention Contact Centre.
 
 ## Where to find things
 

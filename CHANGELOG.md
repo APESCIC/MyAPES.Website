@@ -5,6 +5,31 @@ for the MyAPES Website. Public-facing release details are maintained separately
 in [`public/CHANGELOG.md`](public/CHANGELOG.md) and presented through the
 [Change Log Hub](https://myapes.me.uk/change-log-hub/).
 
+## [3.2.5] - 2026-12-30
+
+Status: Beta (carried by the milestone title, `v3.2.5 Actions Cloudron deploy`)
+
+Change type: Patch
+
+Summary: Actions Cloudron deploy. Published tags can now be deployed to
+Cloudron from GitHub Actions, and the version files catch up with the
+milestone that was already merged.
+
+Repository changes:
+
+- `.github/workflows/deploy-cloudron.yml` deploys a published `vX.Y.Z` tag
+  with `gh workflow run deploy-cloudron.yml -f tag=vX.Y.Z` (#25).
+- `AGENTS.md` records the Actions deploy command.
+
+Release records:
+
+- Repository and public version: `3.2.5` (shown as `v3.2.5` in footers).
+
+Validation:
+
+- `php scripts/check-site.php` and CI on the version-bump pull request.
+- After the deploy: `https://myapes.me.uk/VERSION` shows `3.2.5`.
+
 ## [3.2.4] - 2026-11-14
 
 Status: Beta (carried by the milestone title, `v3.2.4 Patch: Deploy and 404 fixes`)

@@ -76,13 +76,13 @@
                 compliance changes and internal platform maintenance.
               </p>
               <div class="badge-row">
-                <span class="pill">Current version v3.2.5</span>
-                <span class="pill is-warm">Patch beta update</span>
-                <span class="pill">Actions Cloudron deploy</span>
+                <span class="pill">Current version v3.3.0</span>
+                <span class="pill is-warm">Minor beta update</span>
+                <span class="pill">Contact via Open a ticket</span>
               </div>
               <div class="hero-actions">
                 <a class="button button-secondary" href="#release-list">Expand all releases</a>
-                <a class="button button-secondary" href="#release-v325">View current release</a>
+                <a class="button button-secondary" href="#release-v330">View current release</a>
               </div>
             </section>
 
@@ -148,10 +148,58 @@
 
               <div id="release-list" class="release-list">
 <article
-                  id="release-v325"
+                  id="release-v330"
                   class="release-item"
                   data-release-item
                   data-current="true"
+                  data-version="v3.3.0"
+                  data-date="2026-12-30"
+                  data-status="beta"
+                  data-type="minor"
+                  data-tags="changed public-facing compliance"
+                >
+                  <details open>
+                    <summary>
+                      <span class="release-summary-version">v3.3.0</span>
+                      <span class="release-summary-date">2026-12-30</span>
+                    </summary>
+                    <div class="release-body">
+                      <div class="badge-row release-badges">
+                        <span class="pill">Version v3.3.0</span>
+                        <span class="pill">Beta</span>
+                        <span class="pill">Changed</span>
+                        <span class="pill">Public-facing</span>
+                      </div>
+                      <h3>Summary</h3>
+                      <p>
+                        Contact via Open a ticket. Contact Centre is retired on MyAPES. Public
+                        contact links go to Open a ticket, and the contact page embeds the MyAPES
+                        Account form.
+                      </p>
+                      <h3>Detailed changes</h3>
+                      <ul class="clean-list mini-list">
+                        <li>The contact page embeds the Open a ticket form, with a fallback link to MyAPES Account.</li>
+                        <li>Home, Support, Fun Zone, Resource Hub, Resources and Account pages now link to Open a ticket.</li>
+                        <li>Privacy and cookie notices explain the contact page embed.</li>
+                        <li>Footer version labels now read <code>v3.3.0</code>.</li>
+                      </ul>
+                      <h3>Affected areas</h3>
+                      <ul class="clean-list mini-list">
+                        <li>Contact, Support, Fun Zone, Resource Hub, Resources, Account, Privacy and Cookies</li>
+                        <li>Footer version labels, the sitemap and the Change Log Hub</li>
+                      </ul>
+                      <h3>Validation</h3>
+                      <ul class="clean-list mini-list">
+                        <li>Site checks and CI on the version-bump pull request</li>
+                        <li>Live check after the deploy: <code>/VERSION</code> shows 3.3.0</li>
+                      </ul>
+                    </div>
+                  </details>
+                </article>
+<article
+                  id="release-v325"
+                  class="release-item"
+                  data-release-item
                   data-version="v3.2.5"
                   data-date="2026-12-30"
                   data-status="beta"
@@ -1072,7 +1120,7 @@
               Public contact: <a class="js-protected-email" href="/contact/" data-user="info" data-domain="apes.org.uk" data-show-address="true" rel="nofollow">Email APES</a> &middot;
               <a href="tel:01744374015">01744 374 015</a>
             </p>
-            <p>Website version: <a href="../change-log-hub/index.html">MyAPES v3.2.5</a></p>
+            <p>Website version: <a href="../change-log-hub/index.html">MyAPES v3.3.0</a></p>
           </div>
         </div>
       </footer>

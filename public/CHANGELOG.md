@@ -2,6 +2,31 @@
 
 All notable public-facing MyAPES changes are recorded here.
 
+## [3.3.0] - 2026-12-30
+
+Status: Beta
+
+Change type: Minor
+
+Summary: Contact via Open a ticket. Contact Centre is retired on MyAPES. Public contact links go to Open a ticket, and the contact page embeds the MyAPES Account form.
+
+Detailed changes:
+
+- The contact page embeds the Open a ticket form and keeps the address, telephone and email routes.
+- Home, Support, Fun Zone, Resource Hub, Resources and Account pages now link to Open a ticket.
+- Privacy and cookie notices explain that the contact embed collects ticket details and can create a Public Account.
+- Footer version labels now read `v3.3.0`.
+
+Affected areas:
+
+- Contact, Support, Fun Zone, Resource Hub, Resources, Account, Privacy, Cookies, sitemap and the Change Log Hub
+
+Version decision:
+
+- Previous version: v3.2.5
+- New version: v3.3.0
+- Version type: minor; beta status is carried by the milestone title
+
 ## [3.2.5] - 2026-12-30
 
 Status: Beta

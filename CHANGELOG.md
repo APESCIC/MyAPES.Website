@@ -5,6 +5,34 @@ for the MyAPES Website. Public-facing release details are maintained separately
 in [`public/CHANGELOG.md`](public/CHANGELOG.md) and presented through the
 [Change Log Hub](https://myapes.me.uk/change-log-hub/).
 
+## [3.3.0] - 2026-12-30
+
+Status: Beta (carried by the milestone title, `v3.3.0 Contact via Open a ticket`)
+
+Change type: Minor
+
+Summary: Contact via Open a ticket. Contact Centre is retired on this site.
+Public contact links go to Open a ticket, and the contact page embeds the
+MyAPES Account form.
+
+Repository changes:
+
+- `/contact/` embeds the MyAPES Account Open a ticket form, with a fallback
+  link to `https://myaccount.myapes.me.uk/open-a-ticket` (#33).
+- Current public pages replace Contact Centre links and labels with Open a
+  ticket (#34).
+- Privacy and cookie notices describe the contact page embed (#33).
+- `AGENTS.md` records the Open a ticket contact route.
+
+Release records:
+
+- Repository and public version: `3.3.0` (shown as `v3.3.0` in footers).
+
+Validation:
+
+- `php scripts/check-site.php` and CI on the version-bump pull request.
+- After the deploy: `https://myapes.me.uk/VERSION` shows `3.3.0`.
+
 ## [3.2.5] - 2026-12-30
 
 Status: Beta (carried by the milestone title, `v3.2.5 Actions Cloudron deploy`)

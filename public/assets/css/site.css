@@ -288,3 +288,20 @@ h3 { margin-bottom: 0.65rem; font-size: 1.12rem; line-height: 1.2; }
   .hero-card h1, .hero-card .lead, .hero-card .hero-actions, .hero-card .stats-grid { width: min(300px, calc(100vw - 3rem)) !important; max-width: min(300px, calc(100vw - 3rem)) !important; }
   .hero-card .button { width: min(300px, calc(100vw - 3rem)) !important; max-width: min(300px, calc(100vw - 3rem)) !important; }
 }
+
+.contact-form-embed { overflow: visible; }
+.contact-form-embed [data-myapes-form-embed],
+.contact-form-embed iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-height: 32rem;
+  border: 0;
+}
+.contact-form-fallback { margin-top: 1rem; }
+
+@media (max-width: 720px) {
+  .section-shell.contact-form-embed { overflow: visible; }
+  .contact-form-embed > *,
+  .contact-form-embed iframe { max-width: 100%; }
+}

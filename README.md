@@ -58,8 +58,8 @@ For PHP/HTML editing in JetBrains IDEs:
 
 - Public release records: `public/CHANGELOG.md`
 - Change log hub page: `public/change-log-hub/index.html`
-- Site version: `public/VERSION` (`3.2.5`, shown as `v3.2.5`)
-- Repository version: `VERSION` (`3.2.5`)
+- Site version: `public/VERSION` (`3.3.0`, shown as `v3.3.0`)
+- Repository version: `VERSION` (`3.3.0`)
 
 ## Support and community
 

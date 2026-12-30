@@ -2,6 +2,28 @@
 
 All notable public-facing MyAPES changes are recorded here.
 
+## [3.2.5] - 2026-12-30
+
+Status: Beta
+
+Change type: Patch
+
+Summary: Actions Cloudron deploy. The public site version moves to 3.2.5 so the published release can be deployed from GitHub Actions.
+
+Detailed changes:
+
+- Footer version labels now read `v3.2.5`.
+
+Affected areas:
+
+- Footer version labels and the Change Log Hub
+
+Version decision:
+
+- Previous version: v3.2.4
+- New version: v3.2.5
+- Version type: patch; beta status is carried by the milestone title
+
 ## [3.2.4] - 2026-11-14
 
 Status: Beta
